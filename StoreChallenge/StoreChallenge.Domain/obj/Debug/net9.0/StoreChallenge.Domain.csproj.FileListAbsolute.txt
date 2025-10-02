@@ -1,0 +1,11 @@
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\bin\Debug\net9.0\StoreChallenge.Domain.deps.json
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\bin\Debug\net9.0\StoreChallenge.Domain.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\bin\Debug\net9.0\StoreChallenge.Domain.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.AssemblyInfoInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.AssemblyInfo.cs
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.csproj.CoreCompileInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\refint\StoreChallenge.Domain.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\StoreChallenge.Domain.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Domain\obj\Debug\net9.0\ref\StoreChallenge.Domain.dll

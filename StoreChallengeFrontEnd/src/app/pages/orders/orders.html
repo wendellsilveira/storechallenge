@@ -1,0 +1,188 @@
+<div class="container mt-4">
+  <h2>Lista de Pedidos</h2>
+
+  <button class="btn btn-success mb-3" (click)="openForm()" data-bs-toggle="modal" data-bs-target="#formModal">
+    + Criar Novo Pedido
+  </button>
+
+  <table class="table table-bordered table-hover">
+    <thead class="table-light">
+      <tr>
+        <th></th>
+        <th>#</th>
+        <th>Cliente</th>
+        <th>Data</th>
+        <th>Total</th>
+        <th>Status</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let order of orders">
+        <td>
+          <button class="btn btn-sm btn-outline-primary" (click)="toggleExpand(order.id!)">
+            <i class="bi" [ngClass]="expandedOrderId === order.id ? 'bi-chevron-up' : 'bi-chevron-down'"></i>
+          </button>
+        </td>
+        <td>{{ order.id }}</td>
+        <td>{{ order.customerName }}</td>
+        <td>{{ order.orderDate | date:'dd/MM/yyyy HH:mm' }}</td>
+        <td>R$ {{ order.totalAmount }}</td>
+        <td>{{ order.status }}</td>
+        <td>
+          <button class="btn btn-sm btn-info me-1" (click)="detailOrder(order.id!)" data-bs-toggle="modal"
+            data-bs-target="#detailModal">
+            <i class="bi bi-search"></i>
+          </button>
+          <button class="btn btn-sm btn-warning me-1" (click)="openForm(order)" data-bs-toggle="modal"
+            data-bs-target="#formModal">
+            <i class="bi bi-pencil"></i>
+          </button>
+          <button class="btn btn-sm btn-danger" (click)="deleteOrder(order.id!)">
+            <i class="bi bi-trash"></i>
+          </button>
+        </td>
+      </tr>
+
+      <!-- linha expandida para itens -->
+      <tr *ngFor="let order of orders">
+        <td colspan="7" *ngIf="expandedOrderId === order.id">
+          <h6>Itens do Pedido</h6>
+          <table class="table table-sm table-striped">
+            <thead>
+              <tr>
+                <th>Produto</th>
+                <th>Qtd</th>
+                <th>Preço Unit.</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let it of order.itens">
+                <td>{{ it.productName }}</td>
+                <td>{{ it.quantity }}</td>
+                <td>R$ {{ it.unitPrice }}</td>
+                <td>R$ {{ it.totalPrice }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Modal Detalhes -->
+<div class="modal fade" id="detailModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content" *ngIf="selectedOrder">
+      <div class="modal-header">
+        <h5 class="modal-title">Detalhes do Pedido #{{ selectedOrder.id }}</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Cliente:</strong> {{ selectedOrder.customerName }}</p>
+        <p><strong>Data:</strong> {{ selectedOrder.orderDate | date:'dd/MM/yyyy HH:mm' }}</p>
+        <p><strong>Status:</strong> {{ selectedOrder.status }}</p>
+
+        <h6>Itens</h6>
+        <ul>
+          <li *ngFor="let it of selectedOrder.itens">
+            {{ it.productName }} — {{ it.quantity }} x R$ {{ it.unitPrice }} = R$ {{ it.totalPrice }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Form Criar/Alterar -->
+<div class="modal fade" id="formModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">{{ isEditing ? 'Alterar Pedido' : 'Criar Novo Pedido' }}</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <form (ngSubmit)="saveOrder()" #orderForm="ngForm">
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label">Id do Cliente</label>
+            <input type="text" class="form-control" name="customerId" required [(ngModel)]="formOrder.customerId">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Data do pedido</label>
+            <input type="text" class="form-control" name="orderDate" required [(ngModel)]="formOrder.orderDate">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Status</label>
+            <select class="form-select" name="status" required [(ngModel)]="formOrder.status">
+              <option value="Pending">Pending</option>
+              <option value="Completed">Completed</option>
+              <option value="Canceled">Canceled</option>
+            </select>
+          </div>
+
+          <h6>Itens do Pedido</h6>
+          <table class="table table-sm">
+            <thead>
+              <tr>
+                <th>Produto</th>
+                <th>Qtd</th>
+                <th>Unitário</th>
+                <th>Total</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let item of formOrder.itens; let i = index">
+                <td>
+                  <select class="form-select" name="product{{i}}" [(ngModel)]="item.productId"
+                    (change)="onProductChange(item)">
+                    <option [ngValue]="null">Selecione...</option>
+                    <option *ngFor="let p of products" [ngValue]="p.id">{{ p.name }} — R$ {{ p.price }}</option>
+                  </select>
+                </td>
+
+                <td>
+                  <input type="number" class="form-control" name="quantity{{i}}" min="1" [(ngModel)]="item.quantity"
+                    (input)="updateItemTotal(item)">
+                </td>
+
+                <td>R$ {{ item.unitPrice }}</td>
+                <td>R$ {{ item.totalPrice }}</td>
+
+                <td>
+                  <button type="button" class="btn btn-sm btn-danger" (click)="removeItem(i)">
+                    <i class="bi bi-trash"></i>
+                  </button>
+                </td>
+              </tr>
+
+              <tr *ngIf="formOrder.itens.length === 0">
+                <td colspan="5" class="text-center">Nenhum item adicionado</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <button type="button" class="btn btn-sm btn-outline-primary mb-3" (click)="addItem()">+ Adicionar
+            Produto</button>
+
+          <hr>
+          <p><strong>Total do Pedido:</strong> R$ {{ formOrder.totalAmount }}</p>
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary" [disabled]="formOrder.itens.length === 0 || orderForm.invalid">
+            {{ isEditing ? 'Salvar Alterações' : 'Criar Pedido' }}
+          </button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>

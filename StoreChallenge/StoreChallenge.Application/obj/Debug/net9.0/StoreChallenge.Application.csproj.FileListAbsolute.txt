@@ -1,0 +1,15 @@
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\bin\Debug\net9.0\StoreChallenge.Application.deps.json
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\bin\Debug\net9.0\StoreChallenge.Application.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\bin\Debug\net9.0\StoreChallenge.Application.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\bin\Debug\net9.0\StoreChallenge.Domain.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\bin\Debug\net9.0\StoreChallenge.Domain.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.csproj.AssemblyReference.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.AssemblyInfoInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.AssemblyInfo.cs
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.csproj.CoreCompileInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreCha.A26AA182.Up2Date
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\refint\StoreChallenge.Application.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\StoreChallenge.Application.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Application\obj\Debug\net9.0\ref\StoreChallenge.Application.dll

@@ -1,0 +1,6 @@
+@StoreChallenge.Api_HostAddress = http://localhost:5064
+
+GET {{StoreChallenge.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

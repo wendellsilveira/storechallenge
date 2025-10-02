@@ -1,0 +1,17 @@
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Infrastructure.deps.json
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Infrastructure.runtimeconfig.json
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Infrastructure.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Infrastructure.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Domain.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\bin\Debug\net9.0\StoreChallenge.Domain.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.csproj.AssemblyReference.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.AssemblyInfoInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.AssemblyInfo.cs
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.csproj.CoreCompileInputs.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreCha.BB2AAA6D.Up2Date
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\refint\StoreChallenge.Infrastructure.dll
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.pdb
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\StoreChallenge.Infrastructure.genruntimeconfig.cache
+C:\StoreChallenge\StoreChallenge\StoreChallenge.Infrastructure\obj\Debug\net9.0\ref\StoreChallenge.Infrastructure.dll

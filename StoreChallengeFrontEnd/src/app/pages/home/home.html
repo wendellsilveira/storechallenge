@@ -1,0 +1,107 @@
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+
+      <p>Candidato: Wendell Carvalho</p>
+
+      <h1 class="mb-3">Avaliação Técnica (C# + Clean Architecture + CQRS + DDD + SQL + MongoDB)</h1>
+
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>O Desafio</strong></div>
+        <div class="card-body card-pre">
+          Desenvolver uma aplicação em C#, na plataforma .NET Core 5 ou superior, obedecendo os seguintes requisitos:
+        </div>
+      </div>
+
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>Instruções</strong></div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">1. Desenvolver back-end utilizando Web Api, seguindo o padrão RESTful.</li>
+          <li class="list-group-item">2. Construir o front-end com Single Page Application. (VueJs, React ou Angular)
+          </li>
+          <li class="list-group-item">3. Não é necessário se preocupar com o layout nem com boas práticas visuais, html,
+            css, etc.</li>
+        </ul>
+      </div>
+
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>Contexto do Projeto</strong></div>
+        <div class="card-body">
+          <p>Você vai construir uma API RESTful que gerencia um sistema de Pedidos de uma loja online. Os pedidos podem
+            ser realizados pelos clientes, e o sistema deve armazenar tanto os dados principais dos pedidos quanto dados
+            complementares relacionados a itens do pedido e status.</p>
+
+
+          <p>A API terá que interagir com um banco de dados relacional (SQL Server) para armazenar os dados do pedido, e
+            com um banco de dados NoSQL (MongoDB) para armazenar os dados para leitura.</p>
+
+
+          <p>A aplicação deve ser desenvolvida com <strong>Clean Architecture</strong>, utilizando <strong>CQRS</strong>
+            (Command Query Responsibility Segregation) para separar os fluxos de leitura e escrita e deve atender ao
+            <strong>DDD</strong>. Você também utilizará um ORM (como o Entity Framework) para o acesso ao banco
+            relacional.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>Observações</strong></div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">• Customer pode ser sempre fixo, consideremos que todos os pedidos serão feitos
+            apenas por um cliente;</li>
+          <li class="list-group-item">• A tabela de produto deve conter apenas três opções.</li>
+        </ul>
+      </div>
+
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>Especificação de ações</strong></div>
+        <div class="card-body">
+          <p>● Adicionar; ● Remover; ● Atualizar; ● Listar; ● Detalhar pedidos.</p>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="card-header"><strong>Entidades Relacionais</strong></div>
+        <div class="card-body">
+          <h5>Customer</h5>
+          <ul>
+            <li>Id (PK)</li>
+            <li>Name</li>
+            <li>Email</li>
+            <li>Phone</li>
+          </ul>
+
+          <h5>Order</h5>
+          <ul>
+            <li>Id (PK)</li>
+            <li>CustomerId (FK para Customer)</li>
+            <li>OrderDate</li>
+            <li>TotalAmount</li>
+            <li>Status (Enum - mapeado para OrderStatus)</li>
+          </ul>
+
+          <h5>OrderItem</h5>
+          <ul>
+            <li>Id (PK)</li>
+            <li>OrderId (FK para Order)</li>
+            <li>ProductId</li>
+            <li>ProductName</li>
+            <li>Quantity</li>
+            <li>UnitPrice</li>
+            <li>TotalPrice</li>
+          </ul>
+
+          <h5>Produto (Product)</h5>
+          <ul>
+            <li>Id (PK)</li>
+            <li>Name</li>
+            <li>Price</li>
+          </ul>
+        </div>
+      </div>
+    </div>

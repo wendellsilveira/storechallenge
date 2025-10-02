@@ -1,0 +1,5 @@
+﻿Comando para gerar o migrate inicial:
+dotnet ef migrations add MigrationInicial --project StoreChallenge.Infrastructure -s StoreChallenge.Api -c AppDbContext --verbose
+
+Comando para atualizar o banco:
+dotnet ef database update MigrationInicial --project StoreChallenge.Infrastructure -s StoreChallenge.Api -c AppDbContext --verbose
